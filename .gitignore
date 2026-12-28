@@ -1,0 +1,6 @@
+build/
+vendor/
+.DS_Store
+*.wav
+*.m4a
+docs/시안_v3/영상/

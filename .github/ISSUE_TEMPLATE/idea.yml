@@ -1,0 +1,10 @@
+name: Idea / 제안
+description: Something that would help you whisper / 있으면 좋겠는 것
+body:
+  - type: textarea
+    id: when
+    attributes:
+      label: When would you use it? / 언제 필요한가요?
+      description: The situation matters more than the feature / 기능보다 상황을 알려 주세요
+    validations:
+      required: true
