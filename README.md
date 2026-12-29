@@ -13,7 +13,7 @@ Press a shortcut, whisper, press it again. Your words are pasted where you were 
 
 ## Requirements
 
-- A Mac with Apple silicon. It is built for macOS 14 or later, but so far it has only been run on one Mac: M4, 16 GB, macOS 26.5.
+- A Mac with Apple silicon. It is built for macOS 14 or later, but so far it has only been run on two Macs: an M4 with 16 GB on macOS 26.5, and an M1 Pro MacBook on macOS 26.5.2.
 - About 3.5 GB of free disk space to download the speech model (2.4 GB).
 - About 2.4 GB of memory while the model is loaded. It unloads after 5 idle minutes.
 - You can switch to a light model in Settings (0.5 GB download, about 0.6 GB of memory), but it gets far more wrong when you whisper. See the table below.
@@ -21,7 +21,7 @@ Press a shortcut, whisper, press it again. Your words are pasted where you were 
 
 ## Install
 
-These steps worked on the Mac the app was made on. They have not been tried on another Mac yet. macOS shows the app as “LowVoice” in its warning, permission requests, and System Settings lists.
+These steps worked on the Mac the app was made on. On a second Mac (M1 Pro), the app was copied over by hand and dictation worked, but the macOS warning in steps 2 and 3 and the model download button have not been tried there. macOS shows the app as “LowVoice” in its warning, permission requests, and System Settings lists.
 
 1. Download the `.dmg` from [Releases](https://github.com/calm-developer/lowvoice/releases), open it, and drag Low Voice to Applications.
 2. Open Low Voice. macOS will refuse, because this app is not notarized by Apple.
@@ -83,7 +83,7 @@ The audio settings were chosen using these same recordings, so expect worse in r
 
 These are built, but nobody has confirmed them in real use. Please report anything odd.
 
-- Installing on another Mac, or any macOS version other than 26.5
+- Installing from a browser download on another Mac, or any macOS version other than 26.5
 - The download button in the app (the download code itself was tested with the full file)
 - Pressing Return after pasting
 - Speaking and pasting while holding the shortcut, recording with a microphone chosen in the app, and physically unplugging one while recording
